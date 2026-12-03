@@ -1,0 +1,59 @@
+# Fig. 9c: P99 latency (us) vs offered load (Gb/s), 1518 B, of the curves this artifact does not simulate, as reported in the paper.
+# BF-like falls back to RB 1024 for packets over 252 B and is plotted with RB_1024's curve.
+system,gbps,p99_us
+RB_1024,1,1.737
+RB_1024,35,1.762
+RB_1024,100,1.983
+RB_1024,176,1.976
+RB_1024,200,2.071
+RB_1024,305,2.314
+RB_1024,311,2.341
+RB_1024,320,2.390
+RB_1024,329,2.429
+RB_1024,340,2.511
+RB_1024,345,2.556
+RB_1024,350,2.661
+RB_1024,355,3.205
+RB_1024,360,116.102
+RB_1024,365,115.639
+RB_256,1,1.738
+RB_256,100,1.902
+RB_256,200,2.038
+RB_256,300,2.262
+RB_256,310,2.295
+RB_256,330,2.379
+RB_256,340,2.484
+RB_256,357,2.633
+RB_256,360,94.231
+RB_256,365,94.585
+RB (CXL.$),1,2.345
+RB (CXL.$),51,2.382
+RB (CXL.$),100,3.117
+RB (CXL.$),101,3.135
+RB (CXL.$),121,5.537
+RB (CXL.$),122,5.759
+RB (CXL.$),123,5.97
+RB (CXL.$),125,6.6
+RB (CXL.$),127,7.512
+RB (CXL.$),148,16.104
+RB (CXL.$),150,244.832
+RB (CXL.$),155,245.051
+RB (CXL.$),160,244.436
+Enso (UP),1,2.51
+Enso (UP),100,2.155
+Enso (UP),125,2.203
+Enso (UP),134,2.217
+Enso (UP),200,2.596
+Enso (UP),300,5.238
+Enso (UP),310,7.269
+Enso (UP),320,8.596
+Enso (UP),330,10.271
+Enso (UP),340,11.346
+Enso (UP),350,12.638
+Enso (UP),360,14.037
+Enso (UP),365,15.391
+Enso (UP),368,15.482
+Enso (UP),369,16.523
+Enso (UP),370,16.092
+Enso (UP),375,111.424
+Enso (UP),380,111.189

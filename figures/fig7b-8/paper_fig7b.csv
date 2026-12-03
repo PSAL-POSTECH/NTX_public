@@ -1,0 +1,4 @@
+# Fig. 7b: core stall time (%) of the systems this artifact does not simulate, as reported in the paper.
+metric,RB (CXL.$),BF-like,Enso (UP)
+LSQ blocked,3.3836,4.4251,6.2166
+Write barrier,13.1327,8.6952,2.1376

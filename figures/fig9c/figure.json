@@ -1,0 +1,11 @@
+{
+  "kind": "latency",
+  "metric": "p99",
+  "title": "Fig. 9c: MacSwap P99 latency, 1518 B (1 core)",
+  "debug_flags": "--debug-flags=LoadgenLatency",
+  "simulated": ["NTX"],
+  "series": ["RB_1024", "RB_256", "RB (CXL.$)", "BF-like", "Enso (UP)", "NTX"],
+  "same_as": {"BF-like": "RB_1024"},
+  "xlim": [0, 400], "xticks": [0, 200, 400],
+  "ylim": [1, 30], "yticks": [1, 4, 16]
+}

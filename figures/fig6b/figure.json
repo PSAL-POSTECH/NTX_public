@@ -1,0 +1,26 @@
+{
+  "kind": "zero-loss",
+  "title": "Fig. 6b: TouchFwd zero-loss throughput",
+  "app": "touchfwd",
+  "simulated": {
+    "RB_1024": "rb1024",
+    "RB_256": "rb256",
+    "NTX": "ntx"
+  },
+  "same_as": {
+    "BF-like": "RB_1024"
+  },
+  "series": [
+    "RB_1024",
+    "RB_256",
+    "RB (CXL.$)",
+    "BF-like",
+    "Enso (UP)",
+    "NTX"
+  ],
+  "figsize": [
+    7,
+    3.2
+  ],
+  "legend_columns": 3
+}

@@ -1,0 +1,21 @@
+# Fig. 6a (MacSwap): zero-loss throughput (Gb/s) of the systems this artifact does not simulate, as reported in the paper.
+# BF-like falls back to RB 1024 for packets over 252 B; its empty cells are plotted with RB_1024's result.
+size,cores,RB (CXL.$),BF-like,Enso (UP)
+64,1,50,40.5,45.3
+64,2,97,78,90.1
+64,4,182,123,173.3
+128,1,80,77.2,86.6
+128,2,145,147.4,172.6
+128,4,235,164.2,286.1
+256,1,109,,160.6
+256,2,183,,312.2
+256,4,240,,306.1
+512,1,132,,283.3
+512,2,260,,363.4
+512,4,310,,355
+1024,1,146,,364.9
+1024,2,273,,378.2
+1024,4,311,,347
+1518,1,149,,370
+1518,2,272,,373
+1518,4,299,,348

@@ -1,0 +1,18 @@
+{
+  "kind": "breakdown",
+  "title": "Fig. 7b/8: MacSwap core stall time and cycle breakdown",
+  "runs": [
+    {"system": "RB_1024", "config": "macswap/rb1024-1c", "size": 64, "rate": 50},
+    {"system": "RB_256", "config": "macswap/rb256-1c", "size": 64, "rate": 50},
+    {"system": "NTX", "config": "macswap/ntx-1c-stats", "size": 64, "rate": 50}
+  ],
+  "fig7b": {
+    "title": "Fig. 7b: MacSwap core stall time (1 core, 64 B)",
+    "series": ["RB_1024", "RB_256", "RB (CXL.$)", "BF-like", "Enso (UP)", "NTX"],
+    "label_series": ["NTX"]
+  },
+  "fig8": {
+    "title": "Fig. 8: MacSwap core cycle breakdown (1 core, 64 B)",
+    "rows": ["RB_1024", "RB (CXL.$)", "NTX"]
+  }
+}

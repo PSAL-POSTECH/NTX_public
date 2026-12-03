@@ -1,0 +1,32 @@
+{
+  "kind": "zero-loss",
+  "title": "Fig. 6a: MacSwap zero-loss throughput",
+  "app": "macswap",
+  "simulated": {
+    "RB_1024": "rb1024",
+    "RB_256": "rb256",
+    "NTX": "ntx"
+  },
+  "same_as": {
+    "BF-like": "RB_1024"
+  },
+  "link_limit": {
+    "NTX": [
+      1024,
+      1518
+    ]
+  },
+  "series": [
+    "RB_1024",
+    "RB_256",
+    "RB (CXL.$)",
+    "BF-like",
+    "Enso (UP)",
+    "NTX"
+  ],
+  "figsize": [
+    13,
+    3.2
+  ],
+  "legend_columns": 6
+}

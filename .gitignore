@@ -1,0 +1,32 @@
+# gem5 build outputs (the container build writes them here)
+/gem5/build/
+/gem5/gem5_build_*/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Simulation outputs and local logs
+m5out/
+/work/
+
+# Docker image of the simulations (in the Zenodo archive, not in git)
+/ntx-gem5.tar
+
+# Kernel, disk images, checkpoints and request traces (in the Zenodo archive; MANIFEST.tsv lists them)
+/resources/*
+!/resources/MANIFEST.tsv
+
+# Experiment outputs
+/outputs/
+
+# Hardware part: the Docker image, the prebuilt netlist and VCD, and the OpenROAD package
+# (in the Zenodo archive, not in git)
+/hardware/ntx-rtl.tar
+/hardware/prebuilt/
+/hardware/env/
+
+# Hardware outputs
+/hardware/results/
+/hardware/synth/out/
+/hardware/synth/synth.ys

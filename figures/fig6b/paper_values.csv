@@ -1,0 +1,12 @@
+# Fig. 6b (TouchFwd): zero-loss throughput (Gb/s) of the systems this artifact does not simulate, as reported in the paper.
+# BF-like falls back to RB 1024 for packets over 252 B; its empty cells are plotted with RB_1024's result.
+size,cores,RB (CXL.$),BF-like,Enso (UP)
+64,1,41,37.6,41.6
+64,2,80,72.6,82
+64,4,157,122.9,152.6
+256,1,101,,105.4
+256,2,178,,210.5
+256,4,246,,259
+1518,1,127,,202
+1518,2,229,,259
+1518,4,298,,265

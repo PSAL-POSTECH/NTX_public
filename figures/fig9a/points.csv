@@ -1,0 +1,8 @@
+# Fig. 9a (MacSwap, 1 core): the 1 Gb/s point of every simulated system and packet size.
+system,size,rate,config
+RB_1024,64,1,macswap/rb1024-1c-latency
+RB_1024,1518,1,macswap/rb1024-1c-latency
+RB_256,64,1,macswap/rb256-1c-latency
+RB_256,1518,1,macswap/rb256-1c-latency
+NTX,64,1,macswap/ntx-1c-latency
+NTX,1518,1,macswap/ntx-1c-latency

@@ -1,0 +1,5 @@
+# Fig. 10a (MICA, Tiny, GET95): zero-loss request rate (Mpps) of the points this artifact does not simulate, as reported in the paper.
+workload,cores,RB (CXL.$),BF-like,Enso (SP)
+tiny,1,11.4,10,10.8
+tiny,2,21.4,17.7,20.2
+tiny,4,38.4,34.3,31.2

@@ -1,0 +1,6 @@
+# Fig. 10b (MICA, Large, GET95): zero-loss request rate (Mpps) of the points this artifact does not simulate, as reported in the paper.
+# BF-like falls back to RB 1024 for packets over 252 B; its empty cells are plotted with RB_1024's result.
+workload,cores,RB (CXL.$),BF-like,Enso (SP)
+large,1,2,,2.2
+large,2,3.3,,3.7
+large,4,4.2,,4.6

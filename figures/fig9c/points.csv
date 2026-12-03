@@ -1,0 +1,20 @@
+# Fig. 9c (MacSwap, 1 core, 1518 B): offered load (Gb/s) and configuration of every point of the NTX curve.
+system,size,rate,config
+NTX,1518,1,macswap/ntx-1c-latency
+NTX,1518,35,macswap/ntx-1c-latency
+NTX,1518,176,macswap/ntx-1c-latency
+NTX,1518,185,macswap/ntx-1c-latency
+NTX,1518,200,macswap/ntx-1c-latency
+NTX,1518,300,macswap/ntx-1c-latency
+NTX,1518,310,macswap/ntx-1c-latency
+NTX,1518,320,macswap/ntx-1c-latency
+NTX,1518,330,macswap/ntx-1c-latency
+NTX,1518,340,macswap/ntx-1c-latency
+NTX,1518,350,macswap/ntx-1c-latency
+NTX,1518,360,macswap/ntx-1c-latency
+NTX,1518,370,macswap/ntx-1c-latency
+NTX,1518,380,macswap/ntx-1c-latency
+NTX,1518,385,macswap/ntx-1c-stats
+NTX,1518,390,macswap/ntx-1c-stats
+NTX,1518,395,macswap/ntx-1c-stats
+NTX,1518,400,macswap/ntx-1c-stats

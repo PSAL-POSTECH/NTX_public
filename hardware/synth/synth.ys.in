@@ -1,0 +1,45 @@
+# synth.ys.in - NTX logic synthesis (E1): ASAP7 RVT TT, NC=64.
+# SRAM macros are read as black boxes (-lib) and are not part of the logic area.
+# run_synth.sh replaces ASAP7_DIR with the PDK path.
+read_verilog ../rtl/rtl/ntx_top.v \
+  ../rtl/rtl/rr_arb.v \
+  ../rtl/rtl/rep_ff.v \
+  ../rtl/tx/rtl/mem_rd_arb.v \
+  ../rtl/tx/rtl/rvslice.v \
+  ../rtl/tx/rtl/skid_buf.v \
+  ../rtl/rx/rtl/ntx_rx_top_nc_v2.v \
+  ../rtl/rx/rtl/ntx_cc_rx.v \
+  ../rtl/rx/rtl/cxl_rx_queue.v \
+  ../rtl/rx/rtl/ntx_pri.v \
+  ../rtl/rx/rtl/rx_ring.v \
+  ../rtl/rx/rtl/rx_walker.v \
+  ../rtl/rx/rtl/ntx_rx_batch_mgr_v3.v \
+  ../rtl/rx/rtl/rx_deliv_engine.v \
+  ../rtl/rx/rtl/cmd_queue.v \
+  ../rtl/rx/rtl/wr_arb.v \
+  ../rtl/tx/rtl/tx_cmd_decode.v \
+  ../rtl/tx/rtl/tx_batch_mgr_top.v \
+  ../rtl/tx/rtl/ntx_tx_batch_mgr.v \
+  ../rtl/tx/rtl/burst_sequencer.v \
+  ../rtl/tx/rtl/tx_pkt_buf_desc.v \
+  ../rtl/tx/rtl/tx_egress_pipe.v
+read_verilog -lib ../rtl/rx/rtl/rx_pkt_sram.v ../rtl/rx/rtl/cmd_sram.v ../rtl/rx/rtl/cc_wrcur_sram.v ../rtl/rx/rtl/cxl_rxq_sram.v
+chparam -set NC 64 -set N_SLOTS 64 -set TX_EGRESS 1 -set CMD_MAXDAT 256 ntx_top
+hierarchy -check -top ntx_top
+proc
+opt
+fsm -norecode
+opt
+memory_map
+opt
+techmap
+opt
+clean
+opt
+opt_clean -purge
+dfflibmap -liberty ASAP7_DIR/asap7sc7p5t_28/LIB/NLDM/asap7sc7p5t_SEQ_RVT_TT_nldm_220123.lib
+abc -liberty ASAP7_DIR/asap7sc7p5t_28/LIB/NLDM/asap7sc7p5t_COMB_RVT_TT_merged.lib -D 1000 -script "+strash; balance; rewrite; refactor; rewrite -z; balance; rewrite -z; refactor -z; balance; rewrite; map; cleanup; buffer -N 64"
+opt -full
+clean
+tee -o out/stat.txt stat -liberty ASAP7_DIR/asap7sc7p5t_28/LIB/NLDM/asap7sc7p5t_FULL_RVT_TT_merged.lib
+write_verilog out/ntx_top_mapped.v

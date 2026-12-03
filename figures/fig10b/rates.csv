@@ -1,0 +1,5 @@
+# Fig. 10b (MICA, Large, GET95): request rate (Mpps) of each point of the simulated systems. Each point runs at this rate and 0.1 Mpps above it.
+workload,cores,RB_1024,RB_256,NTX
+large,1,2,2,2.3
+large,2,2.9,3.6,3.8
+large,4,2.9,4.8,5

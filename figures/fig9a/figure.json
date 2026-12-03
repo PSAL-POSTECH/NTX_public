@@ -1,0 +1,10 @@
+{
+  "kind": "latency",
+  "metric": "zero-load",
+  "title": "Fig. 9a: MacSwap zero-load mean latency (1 core)",
+  "debug_flags": "--debug-flags=LoadgenLatency",
+  "network_rtt_ns": 1080,
+  "reference": "RB_1024",
+  "sizes": [64, 1518],
+  "series": ["RB_1024", "RB_256", "RB (CXL.$)", "BF-like", "Enso (UP)", "NTX"]
+}

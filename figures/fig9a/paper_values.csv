@@ -1,0 +1,8 @@
+# Fig. 9a: zero-load end-host latency normalized to RB_1024, of the systems this artifact does not simulate, as reported in the paper.
+system,size,norm
+BF-like,64,0.703097
+BF-like,1518,1
+Enso (UP),64,1.191257
+Enso (UP),1518,1.195588
+RB (CXL.$),64,0.990893
+RB (CXL.$),1518,1.313235

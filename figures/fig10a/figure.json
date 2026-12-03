@@ -1,0 +1,26 @@
+{
+  "kind": "zero-loss",
+  "title": "Fig. 10a: MICA zero-loss throughput (Tiny, GET95)",
+  "app": "mica-tiny",
+  "unit": "Mpps",
+  "step": 0.1,
+  "group": "workload",
+  "simulated": {
+    "RB_1024": "rb1024",
+    "RB_256": "rb256",
+    "NTX": "ntx"
+  },
+  "series": [
+    "RB_1024",
+    "RB_256",
+    "RB (CXL.$)",
+    "BF-like",
+    "Enso (SP)",
+    "NTX"
+  ],
+  "ylabel": "Request rate (Mops)",
+  "ylim": [0, 50],
+  "yticks": [0, 10, 20, 30, 40, 50],
+  "figsize": [5, 2.8],
+  "legend_columns": 3
+}
